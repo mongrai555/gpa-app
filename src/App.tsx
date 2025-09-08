@@ -9,7 +9,7 @@ function GPAApp() {
   const [subject, setSubject] = useState<string>("");
   const [grade, setGrade] = useState<string>("A");
   const [courses, setCourses] = useState<Course[]>([]);
-  const [gpa, setGpa] = useState<number | null>(null);
+  const [gpa, setGpa] = useState<number | null>(null); 
 
   const gradeToPoint: Record<string, number | null> = {
     A: 4.0,
